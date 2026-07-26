@@ -1,3 +1,5 @@
 code_quality_review|9ef6386c499eb173f552b351fabe81713f886c94|PASS|timezone-independent attestation hash and all prior blockers closed|.omo/evidence/code_9ef6-code-review.md
 
 security_review|9ef6386c499eb173f552b351fabe81713f886c94|PASS|all prior blockers closed including TimeZone independence|agent final report
+
+hands_on_qa|9ef6386c499eb173f552b351fabe81713f886c94|PASS|all preflights exact runtime and concurrency evidence TimeZone substitution rollback|.omo/evidence/9ef6386c499eb173f552b351fabe81713f886c94-manual-qa.md
