@@ -1,3 +1,5 @@
 security_review|3b3c449c51b8abb1c335203eda1ecba2d786061e|PASS|prior P1 attestation and actor identity findings closed|.omo/evidence/security-3b3c-gate-review.md
 
 goal_constraint_verification|3b3c449c51b8abb1c335203eda1ecba2d786061e|PASS|controls satisfy goal while real U02 U03 U04 and cutover remain open|.omo/evidence/goal_3b3c-gate-review.md
+
+hands_on_qa|3b3c449c51b8abb1c335203eda1ecba2d786061e|PASS|46 preflights static syntax toml exact runtime hashes and rollback|.omo/evidence/3b3c449c51b8abb1c335203eda1ecba2d786061e-manual-qa.md
