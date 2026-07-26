@@ -1,1 +1,3 @@
 goal_constraint_verification|0cc705a6fa4036028a3840aad065762a43582b01|PASS|.omo/evidence/final_goal_0cc7-gate-review.md
+
+hands_on_qa|0cc705a6fa4036028a3840aad065762a43582b01|PASS|static syntax toml gzip exact hashes 1047 lines terminal row rollback|.omo/evidence/final_goal_0cc7-manual-qa.md
