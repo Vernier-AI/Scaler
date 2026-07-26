@@ -1,0 +1,11 @@
+commit=421abce95de77b8501162a643a86e5c744b0d68b
+tree=d8d863e3e26c322b996d21874aa21a5c5965d902
+command=./scripts/test_runtime_governance.sh
+exit_code=0
+log=docs/evidence/runtime-421abce.log.gz
+log_lines=1105
+raw_log_sha256=798657c3a4004cfb677dda43627877a1fce20c181ee0ded7b4b4cd147b240d3c
+compression=gzip
+normalization=none
+archive_sha256=00c79e420577f1042090dcd3746f12ce32bc30560a326c63ae64ba82340a1ff3
+postgres_image=postgres@sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777

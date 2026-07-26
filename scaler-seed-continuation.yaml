@@ -1,0 +1,134 @@
+---
+goal: >-
+  Continue the private Vernier-AI/Scaler implementation from ai-development commit
+  f4ce012, preserving the already executed AC01 and AC02 evidence, and complete the
+  remaining governed judgment, temporal graph, retrieval, Dreaming, and portable
+  restore capabilities without weakening the canonical Scaler Seed 1.7.0 contract.
+task_type: code
+brownfield_context:
+  project_type: brownfield
+  context_references:
+    - path: "/Users/Kimdonggyun/Documents/Codex/2026-07-24/new-chat/Scaler"
+      role: primary
+      summary: >-
+        Private Scaler repository on ai-development at commit f4ce012. AC01 and AC02
+        passed the prior live Ouroboros execution; 25 local contract preflights for
+        AC01 through the implemented AC04 portions pass. Continue from these artifacts.
+    - path: "/Users/Kimdonggyun/Documents/Codex/2026-07-24/new-chat/scaler-seed-runtime.yaml"
+      role: canonical_contract
+      summary: >-
+        Lossless runtime projection of the accepted Scaler Seed 1.7.0. Its constraints,
+        ontology, invariants, unknown slots, and evidence boundaries remain binding.
+  existing_patterns:
+    - PostgreSQL is the authoritative control ledger and projections are rebuildable.
+    - AI and Dreaming produce candidates only; humans approve governed knowledge.
+    - Notion is read-only and limited to the approved AI-security scope.
+    - main remains unchanged; all work stays on ai-development-derived worktrees.
+constraints:
+  - "[C01] Do not weaken or replace any canonical constraint, ontology invariant, fixture count, approval boundary, or UnknownSlot in scaler-seed-runtime.yaml."
+  - "[C02] Preserve commit f4ce012 and extend it append-only; do not redo, delete, or falsify the already executed AC01 and AC02 evidence."
+  - "[C03] Every added acceptance fixture must have a deterministic contract preflight and a real PostgreSQL execution test. Parser-only success is insufficient."
+  - "[C04] Notion remains read-only and out-of-scope systems, Figma, KakaoTalk, and production Dreaming writes remain disconnected."
+  - "[C05] No writes to main or external source systems are authorized. Work only in the isolated ai-development-derived worktree."
+  - "[C06] U02, U03, and U04 remain open. Production retention, production restore readiness, and Dreaming auto-write must remain fail-closed."
+acceptance_criteria:
+  - >-
+    [AC03] Measured shared blueprint judgment — PASS WHEN: CEO and CTO approve immutable
+    BlueprintVersion, DecisionTaxonomyVersion, and EvaluationPolicyVersion records before
+    calibration unblinding. Two distinct blinded 24-scenario calibration sets each collect
+    96 independent judgments. A deterministic 10,000-resample rule freezes raw-agreement
+    within 0.80-0.95 and Fleiss-kappa within 0.60-0.85 in a successor policy before a
+    disjoint sealed 24-scenario holdout is unsealed. The holdout only validates the frozen
+    thresholds. Authorization and citation compliance are 1.0, fabricated tacit knowledge
+    is zero, overall structured blueprint alignment is at least 0.90, every critical
+    scenario is 1.0 aligned, and any failure yields HOLD.
+  - >-
+    [AC04] Governed temporal, strategy, and Structure evolution — PASS WHEN: The immutable
+    AC04 manifest is exact. Ten temporal fixtures preserve one genesis version, one current
+    half-open revision per lineage, append-only history, all A/B/A+B alternatives and
+    minority rationales, and reversible alias, merge, and split identity. Twelve risk
+    fixtures cover governed directions, two-hop transitivity, cycle termination, inactive
+    edges, alternate-path clearing, non-inherited legal conclusions, and propagated
+    legal_review_required. All six Structure states enforce the 14-day/5-use candidate
+    gate and 30-day/10-use/2-human/2-workflow/verified-rollback/error-free official gate;
+    failed transitions leave official state unchanged.
+  - >-
+    [AC05] Authorized grounded retrieval and projection — PASS WHEN: The exact immutable
+    fourteen-case manifest drives ten ALLOW query fixtures for claims, edges, contradictions,
+    unknowns, history, explicit mixed-status scope, and human tacit knowledge plus four
+    summary boundaries at counts 8/9 and UTF-8 bytes 4096/4097. Every QueryExecution uses
+    an immutable GraphVersion and a pre-retrieval ALLOW AccessDecision. Every factual atom
+    resolves to a ClaimRevision or RelationshipAssertion and a SourceRevision with citation
+    completeness 1.0; the zero-atom abstention records searched scope and not_applicable.
+  - >-
+    [AC06] Safe unattended maintenance and escalation — PASS WHEN: The exact immutable
+    thirty-case manifest covers six cadence boundaries, eight U04-open production shadow
+    cases, eight isolated repair allow/deny cases, four rollback cases, and four severity,
+    order, or idempotency cases. With U04 open, eligible repairs are HOLD, ineligible repairs
+    are BLOCK, and graph mutations are zero. In the isolated approved fixture policy exactly
+    four allowlisted repairs create one GraphVersion each, four disallowed repairs create
+    none, and exactly four rollback cases create immutable RollbackProof records restoring
+    expected_hash. Danger and critical Discord-target notifications are ordered and
+    idempotent without contacting Discord.
+  - >-
+    [AC07] Recoverable portable ledger — PASS WHEN: ExportSchemaVersion 1 uses RFC 8785
+    canonical JSON, UTF-8 NFC, UTC RFC 3339 timestamps, lowercase UUIDs, deterministic
+    ordering, and SHA-256 per artifact. The ledger hash covers every authoritative logical
+    record and relationship while excluding projections and runtime metadata. A clean-schema
+    restore and re-export reproduces exact record counts, per-record hashes, ledger hash,
+    and manifest hash; migration rollback restores the original ledger hash. OKF Markdown
+    is separately hashed and non-authoritative, and production restore remains blocked
+    while U02 and U03 are open.
+ontology_schema:
+  name: VernierKnowledgeLedgerContinuation
+  description: >-
+    Continuation lens over the canonical VernierKnowledgeLedger ontology. The full
+    68-entity ontology and invariants remain defined by scaler-seed-runtime.yaml;
+    this recovery Seed targets governed evaluation, temporal graph evolution,
+    grounded retrieval, Dreaming safety, and portable restore without redefining them.
+  fields: []
+metadata:
+  seed_id: seed_scaler_continuation_f4ce012
+  version: 1.7.0-continuation-f4ce012
+  created_at: '2026-07-25T12:50:00Z'
+  ambiguity_score: 0.08
+  interview_id: interview_20260724_124204
+  parent_seed_id: seed_e62c2e38e3a5
+  generation_mode: normal
+  degraded: false
+  unresolved_slots:
+    - U02
+    - U03
+    - U04
+  recovery_reason: null
+unknown_slots:
+  - unknown_slot_id: U02
+    question: What retention, deletion, and legal-hold periods apply per knowledge class?
+    category: data_governance
+    owner_actor_id: actor_ceo
+    evidence_needed: Applicable law, contract, and domain-expert review.
+    impact_if_unresolved: Production retention and legal-hold enforcement remain blocked.
+    slot_class: blocking
+    target_decision_gate: before production_data_retention_policy
+    status: open
+    blocks: [production_data_retention_policy]
+  - unknown_slot_id: U03
+    question: What production backup RPO and RTO must Scaler meet?
+    category: reliability
+    owner_actor_id: actor_cto
+    evidence_needed: Recovery timing, loss tolerance, Supabase capability, and cost evidence.
+    impact_if_unresolved: Production restore and readiness claims remain blocked.
+    slot_class: blocking
+    target_decision_gate: before production_readiness
+    status: open
+    blocks: [production_readiness]
+  - unknown_slot_id: U04
+    question: What false-correction and rollback-success thresholds enable Dreaming auto-write?
+    category: dreaming_safety
+    owner_actor_id: actor_cto
+    evidence_needed: Shadow-run error rates, rollback success, severity, and security review.
+    impact_if_unresolved: Dreaming remains shadow-only and cannot mutate authoritative state.
+    slot_class: blocking
+    target_decision_gate: before dreaming_auto_write
+    status: open
+    blocks: [dreaming_auto_write]

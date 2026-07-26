@@ -1,0 +1,22 @@
+project_id = "vernier-scaler"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+
+[db]
+major_version = 16
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed_production_bootstrap.sql"]
+
+[storage]
+enabled = true
+file_size_limit = "50MiB"
+
+[storage.buckets.knowledge-artifacts-private]
+public = false
+file_size_limit = "50MiB"
+allowed_mime_types = ["text/plain", "application/json", "application/schema+json"]

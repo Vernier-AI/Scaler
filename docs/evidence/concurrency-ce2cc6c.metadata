@@ -1,0 +1,11 @@
+commit=ce2cc6c37c46b6b85aa53c3beb91336920235b98
+tree=50989cb150881ab455e67cfbe9cf0c8cc6572030
+command=./scripts/test_auth_binding_concurrency.sh
+exit_code=0
+log=docs/evidence/concurrency-ce2cc6c.log.gz
+log_lines=9
+raw_log_sha256=c37272f5c2149dd194bba0becba59344b7c34aae48d08ab788be739c85eaf4fa
+compression=gzip
+normalization=none
+archive_sha256=828e5373aff31f4417644767610711093512568416e178902a08bc7e395f94c9
+postgres_image=postgres@sha256:57c72fd2a128e416c7fcc499958864df5301e940bca0a56f58fddf30ffc07777
